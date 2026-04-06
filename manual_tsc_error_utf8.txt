@@ -1,0 +1,5 @@
+﻿src/app.ts(1,8): error TS1259: Module '"C:/Users/mrpra/backend_API/node_modules/@types/express/index"' can only be default-imported using the 'esModuleInterop' flag
+src/config.ts(1,8): error TS1192: Module '"C:/Users/mrpra/backend_API/node_modules/dotenv/lib/main"' has no default export.
+src/middlewares/authMiddleware.ts(2,8): error TS1192: Module '"C:/Users/mrpra/backend_API/node_modules/@types/jsonwebtoken/index"' has no default export.
+src/routes/authRoutes.ts(4,8): error TS1192: Module '"C:/Users/mrpra/backend_API/node_modules/@types/jsonwebtoken/index"' has no default export.
+src/services/authService.ts(1,8): error TS1192: Module '"C:/Users/mrpra/backend_API/node_modules/@types/bcrypt/index"' has no default export.
